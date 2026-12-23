@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "updated": "2026-12-23T05:10:00Z",
+  "categories": [
+    "weather",
+    "finance",
+    "tools",
+    "social",
+    "fun"
+  ],
+  "extensions": [
+    {
+      "id": "com.example.weather",
+      "name": "Weather",
+      "version": "1.1.1",
+      "description": "Stock-app style forecast for Belize City from Open-Meteo: gradient sky header, hourly strip, 7-day forecast bars, and a details grid.",
+      "publisher": "BuckMe Examples",
+      "category": "weather",
+      "official": true,
+      "rating": 5,
+      "installs": 1,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.weather@1.1.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
+      "permissions": ["network"]
+    }
+  ]
+}
