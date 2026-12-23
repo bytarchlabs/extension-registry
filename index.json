@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-23T05:10:00Z",
+  "updated": "2026-12-23T07:30:00Z",
   "categories": [
     "weather",
     "finance",
@@ -23,6 +23,21 @@
       "tag": "com.example.weather@1.1.1",
       "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
       "permissions": ["network"]
+    },
+    {
+      "id": "com.example.aitools",
+      "name": "AI Tools",
+      "version": "1.0.0",
+      "description": "The app's AI extras screen as an extension: Savings coach, Budget Snap and smart receipt parsing. Demo build with sample data.",
+      "publisher": "BuckMe Examples",
+      "category": "tools",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.aitools@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.aitools%401.0.0/manifest.json",
+      "permissions": ["notifications"]
     }
   ]
 }
