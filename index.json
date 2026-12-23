@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-23T07:30:00Z",
+  "updated": "2026-12-23T17:20:00Z",
   "categories": [
     "weather",
     "finance",
@@ -38,6 +38,21 @@
       "tag": "com.example.aitools@1.0.0",
       "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.aitools%401.0.0/manifest.json",
       "permissions": ["notifications"]
+    },
+    {
+      "id": "com.example.community",
+      "name": "Community",
+      "version": "1.0.1",
+      "description": "The app's community board as an extension: announcements, discussions and events shared with nearby BuckMe friends over the peer network.",
+      "publisher": "BuckMe Examples",
+      "category": "social",
+      "official": true,
+      "rating": 5,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.community@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.community%401.0.1/manifest.json",
+      "permissions": ["social"]
     }
   ]
 }
