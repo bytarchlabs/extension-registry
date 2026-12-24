@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-24T22:11:08Z",
+    "updated":  "2026-12-24T22:16:14Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -491,7 +491,7 @@
                        {
                            "id":  "com.example.streams",
                            "name":  "Streams",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "A media center as an extension: browse provider catalogs, open a title, watch it with a custom player overlay (progress, play/pause, seek, subtitles), and keep a watchlist and continue-watching list.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -499,8 +499,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.streams@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.streams%401.0.0/manifest.json",
+                           "tag":  "com.example.streams@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.streams%401.0.1/manifest.json",
                            "permissions":  [
                                                "network",
                                                "media",
