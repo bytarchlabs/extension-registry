@@ -45,6 +45,7 @@ a repo link to find the official extensions.
 | `rating` | 1-5, the official editorial rating (not user reviews). |
 | `repo` | `owner/name` of the repo the release is published in. The app adds it to the user's repo list on install, so updates keep flowing. |
 | `manifestUrl` | Direct download URL of the release's `manifest.json`. The app fetches this first; the rest of the bundle is discovered from the release's assets. |
+| `installByDefault` | Optional, default `false`. `true` installs the extension automatically on first run, before the user opens the marketplace. The user's explicit uninstall opts it out for good, so only use it for core tools the app should ship with. |
 
 ## Rules for future agents
 
@@ -58,6 +59,11 @@ a repo link to find the official extensions.
 - **`rating` is editorial**, 1-5, not a user-vote aggregate. There is no
   review backend; do not invent one.
 - **`installs` is a soft counter**, informational only.
+- **`installByDefault` is a promise.** An entry marked `true` installs itself
+  on every phone on first run. Only mark core tools (the ones the app is
+  expected to ship with), never something optional, and never remove the
+  field from an entry that is already a default without deciding what
+  happens to the users who never uninstalled it.
 
 ## Publishing an extension here
 
