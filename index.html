@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BuckMe Extensions</title>
+  <link rel="stylesheet" href="assets/hub.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" id="brand">BuckMe <span>Extensions</span></a>
+    <input id="search" type="search" placeholder="Search extensions…" autocomplete="off">
+  </header>
+
+  <main>
+    <section id="home">
+      <div id="hero"></div>
+      <div id="categories"></div>
+      <div id="list" class="grid"></div>
+      <p id="empty" class="empty" hidden>No extensions match that search.</p>
+      <p id="loaderror" class="empty" hidden>
+        Could not load the catalog. If you opened this file directly, serve the
+        repo folder over HTTP instead (<code>python -m http.server</code>).
+      </p>
+    </section>
+
+    <section id="detail" hidden>
+      <button class="back" id="back">← All extensions</button>
+      <div id="detail-body"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>BuckMe extension hub · the catalog is <a href="index.json">index.json</a></span>
+  </footer>
+
+  <script src="assets/hub.js"></script>
+</body>
+</html>
