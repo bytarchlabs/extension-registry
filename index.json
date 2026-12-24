@@ -366,7 +366,7 @@
                        {
                            "id":  "com.example.receipt_box",
                            "name":  "Receipt Box",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Scanned receipts as an extension: search the archive, open a receipt, split it with friends or delete it.",
                            "publisher":  "BuckMe Examples",
                            "category":  "finance",
@@ -374,8 +374,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.receipt_box@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_box%401.0.1/manifest.json",
+                           "tag":  "com.example.receipt_box@1.0.2",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_box%401.0.2/manifest.json",
                            "permissions":  [
                                                "receipts",
                                                "navigation"
