@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-23T17:40:00Z",
+  "updated": "2026-12-24T03:00:00Z",
   "categories": [
     "weather",
     "finance",
@@ -9,21 +9,6 @@
     "fun"
   ],
   "extensions": [
-    {
-      "id": "com.example.weather",
-      "name": "Weather",
-      "version": "1.1.1",
-      "description": "Stock-app style forecast for Belize City from Open-Meteo: gradient sky header, hourly strip, 7-day forecast bars, and a details grid.",
-      "publisher": "BuckMe Examples",
-      "category": "weather",
-      "official": true,
-      "rating": 5,
-      "installs": 1,
-      "repo": "bytarchlabs/buckme-extensions",
-      "tag": "com.example.weather@1.1.1",
-      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
-      "permissions": ["network"]
-    },
     {
       "id": "com.example.aitools",
       "name": "AI Tools",
@@ -37,7 +22,62 @@
       "repo": "bytarchlabs/buckme-extensions",
       "tag": "com.example.aitools@1.0.1",
       "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.aitools%401.0.1/manifest.json",
-      "permissions": ["notifications", "ai"]
+      "permissions": [
+        "notifications",
+        "ai"
+      ]
+    },
+    {
+      "id": "com.example.ask_buck",
+      "name": "Ask BuckMe",
+      "version": "1.0.0",
+      "description": "The AI savings coach as an extension: a text chat with your local BuckMe model about your spending and savings. Answers never leave the phone.",
+      "publisher": "BuckMe Examples",
+      "category": "tools",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.ask_buck@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.ask_buck%401.0.0/manifest.json",
+      "permissions": [
+        "ai"
+      ]
+    },
+    {
+      "id": "com.example.bulk_pool",
+      "name": "Bulk pools",
+      "version": "1.0.0",
+      "description": "Bulk-buy pooling as an extension: friends go in together on a bulk order until the target quantity is reached, then the creator marks it ordered. Pools travel over the peer network and expire after at most 48 hours.",
+      "publisher": "BuckMe Examples",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.bulk_pool@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.bulk_pool%401.0.0/manifest.json",
+      "permissions": [
+        "social"
+      ]
+    },
+    {
+      "id": "com.example.carpool",
+      "name": "Carpool",
+      "version": "1.0.0",
+      "description": "Carpool radar as an extension: friends driving somewhere offer their empty seats, friends heading the same way claim one. Rides leave the radar after 8 hours and travel over the peer network.",
+      "publisher": "BuckMe Examples",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.carpool@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.carpool%401.0.0/manifest.json",
+      "permissions": [
+        "social",
+        "location"
+      ]
     },
     {
       "id": "com.example.community",
@@ -52,7 +92,164 @@
       "repo": "bytarchlabs/buckme-extensions",
       "tag": "com.example.community@1.0.1",
       "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.community%401.0.1/manifest.json",
-      "permissions": ["social"]
+      "permissions": [
+        "social"
+      ]
+    },
+    {
+      "id": "com.example.commute",
+      "name": "Commute cost",
+      "version": "1.0.0",
+      "description": "The commute cost tracker as an extension: log each trip's time and cost, then see what the daily grind really costs per trip and per week. Trip costs are written as normal expense transactions.",
+      "publisher": "BuckMe Examples",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.commute@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.commute%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.errands",
+      "name": "Errands",
+      "version": "1.0.1",
+      "description": "Errand pings as an extension: ask nearby friends for a small hand (pick up bread, drop a parcel), take a ping yourself and mark it done. Pings expire after 24 hours and travel over the peer network.",
+      "publisher": "BuckMe Examples",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.errands@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.errands%401.0.1/manifest.json",
+      "permissions": [
+        "social",
+        "location"
+      ],
+      "contributes": {
+        "items": [
+          {
+            "slot": "nav.item",
+            "label": "Errands",
+            "icon": "campaign_rounded"
+          },
+          {
+            "slot": "bucks.card",
+            "title": "Errands",
+            "subtitle": "Ask friends for a small hand",
+            "icon": "campaign_rounded",
+            "color": "#34C759"
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.example.messages",
+      "name": "Messages",
+      "version": "1.0.0",
+      "description": "Private message threads as an extension: see your chats with friends and groups, search them and open one. Messages travel over the peer network, encrypted end to end.",
+      "publisher": "BuckMe Examples",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.messages@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.messages%401.0.0/manifest.json",
+      "permissions": [
+        "chat",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.no_spend",
+      "name": "No-spend",
+      "version": "1.0.0",
+      "description": "No-spend streaks as an extension: streaks counted from the ledger, a two-week streak calendar and the spend zones that nudge the user when they walk into a place where they overspend.",
+      "publisher": "BuckMe Examples",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.no_spend@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.no_spend%401.0.0/manifest.json",
+      "permissions": [
+        "transactions",
+        "location"
+      ]
+    },
+    {
+      "id": "com.example.price_compare",
+      "name": "Price compare",
+      "version": "1.0.0",
+      "description": "The crowdsourced price book as an extension: what you and your friends paid for everyday items, grouped by item with the latest price per store, cheapest first. Prices travel over the peer network.",
+      "publisher": "BuckMe Examples",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.price_compare@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.price_compare%401.0.0/manifest.json",
+      "permissions": [
+        "social"
+      ]
+    },
+    {
+      "id": "com.example.sou_sou",
+      "name": "Sou-sou",
+      "version": "1.0.0",
+      "description": "The sou-sou tracker as an extension: rotating savings clubs where each member contributes the same amount every round and one member takes the whole pot in turn. Tracked on this phone.",
+      "publisher": "BuckMe Examples",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.sou_sou@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.sou_sou%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.transactions",
+      "name": "Transactions",
+      "version": "1.0.0",
+      "description": "Your full transaction ledger as an extension: every spend and income row with category and date, plus quick entry for a new transaction.",
+      "publisher": "BuckMe Examples",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.transactions@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.transactions%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.weather",
+      "name": "Weather",
+      "version": "1.1.1",
+      "description": "Stock-app style forecast for Belize City from Open-Meteo: gradient sky header, hourly strip, 7-day forecast bars, and a details grid.",
+      "publisher": "BuckMe Examples",
+      "category": "weather",
+      "official": true,
+      "rating": 5,
+      "installs": 1,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.weather@1.1.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
+      "permissions": [
+        "network"
+      ]
     }
   ]
 }
