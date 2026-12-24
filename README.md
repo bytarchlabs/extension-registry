@@ -22,7 +22,7 @@ a repo link to find the official extensions.
       "name": "Weather",
       "version": "1.1.1",
       "description": "...",
-      "publisher": "BuckMe Examples",
+      "publisher": "BytArch Officials",
       "category": "weather",
       "official": true,
       "rating": 5,
