@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-24T18:56:45Z",
+    "updated":  "2026-12-24T18:59:42Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -171,7 +171,7 @@
                        {
                            "id":  "com.example.errands",
                            "name":  "Errands",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Errand pings as an extension: ask nearby friends for a small hand (pick up bread, drop a parcel), take a ping yourself and mark it done. Pings expire after 24 hours and travel over the peer network.",
                            "publisher":  "BuckMe Examples",
                            "category":  "social",
@@ -179,8 +179,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.errands@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.errands%401.0.1/manifest.json",
+                           "tag":  "com.example.errands@1.0.2",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.errands%401.0.2/manifest.json",
                            "permissions":  [
                                                "social",
                                                "location"
