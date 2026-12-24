@@ -48,18 +48,19 @@
                        {
                            "id":  "com.example.ask_buck",
                            "name":  "Ask BuckMe",
-                           "version":  "1.0.0",
-                           "description":  "The AI savings coach as an extension: a text chat with your local BuckMe model about your spending and savings. Answers never leave the phone.",
+                           "version":  "1.0.1",
+                           "description":  "Ask BuckMe as an extension: a chat with your local model plus the quick actions it offers.",
                            "publisher":  "BuckMe Examples",
-                           "category":  "tools",
+                           "category":  "ai",
                            "official":  true,
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.ask_buck@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.ask_buck%401.0.0/manifest.json",
+                           "tag":  "com.example.ask_buck@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.ask_buck%401.0.1/manifest.json",
                            "permissions":  [
-                                               "ai"
+                                               "ai",
+                                               "storage"
                                            ]
                        },
                        {
@@ -117,7 +118,7 @@
                        {
                            "id":  "com.example.checking",
                            "name":  "Checking",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "Your checking account as an extension: the balance, setting it, moving money to savings, and shortcuts to transactions, the scanner and Buck Yourself.",
                            "publisher":  "BuckMe Examples",
                            "category":  "finance",
@@ -125,11 +126,12 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.checking@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.checking%401.0.0/manifest.json",
+                           "tag":  "com.example.checking@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.checking%401.0.1/manifest.json",
                            "permissions":  [
                                                "transactions",
-                                               "profile"
+                                               "profile",
+                                               "navigation"
                                            ]
                        },
                        {
@@ -203,7 +205,7 @@
                        {
                            "id":  "com.example.feed",
                            "name":  "Feed",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "The public feed as an extension: moments from friends, story groups with real thumbnails, cheer counts and the story and post viewers.",
                            "publisher":  "BuckMe Examples",
                            "category":  "social",
@@ -211,8 +213,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.feed@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.feed%401.0.0/manifest.json",
+                           "tag":  "com.example.feed@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.feed%401.0.1/manifest.json",
                            "permissions":  [
                                                "feed",
                                                "navigation"
@@ -344,7 +346,7 @@
                        {
                            "id":  "com.example.profile",
                            "name":  "Profile",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "Your profile as an extension: name, handle and bio, your bucks row and the settings shortcuts, wired to the real profile data.",
                            "publisher":  "BuckMe Examples",
                            "category":  "social",
@@ -352,8 +354,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.profile@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.profile%401.0.0/manifest.json",
+                           "tag":  "com.example.profile@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.profile%401.0.1/manifest.json",
                            "permissions":  [
                                                "profile",
                                                "feed",
@@ -364,7 +366,7 @@
                        {
                            "id":  "com.example.receipt_box",
                            "name":  "Receipt Box",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "Scanned receipts as an extension: search the archive, open a receipt, split it with friends or delete it.",
                            "publisher":  "BuckMe Examples",
                            "category":  "finance",
@@ -372,10 +374,11 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.receipt_box@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_box%401.0.0/manifest.json",
+                           "tag":  "com.example.receipt_box@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_box%401.0.1/manifest.json",
                            "permissions":  [
-                                               "receipts"
+                                               "receipts",
+                                               "navigation"
                                            ]
                        },
                        {
@@ -415,7 +418,7 @@
                        {
                            "id":  "com.example.safety",
                            "name":  "Safety check-in",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "Arm a timer before heading out, confirm you are safe, and let the friends you pick get a heads-up if it runs out.",
                            "publisher":  "BuckMe Examples",
                            "category":  "community",
@@ -423,16 +426,17 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.safety@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.safety%401.0.0/manifest.json",
+                           "tag":  "com.example.safety@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.safety%401.0.1/manifest.json",
                            "permissions":  [
-                                               "safety"
+                                               "safety",
+                                               "receipts"
                                            ]
                        },
                        {
                            "id":  "com.example.savings",
                            "name":  "Family Savings",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "Family Savings as an extension: the locked balance against your goal, setting the goal or balance, and moving money in from checking.",
                            "publisher":  "BuckMe Examples",
                            "category":  "finance",
@@ -440,34 +444,36 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.savings@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.savings%401.0.0/manifest.json",
+                           "tag":  "com.example.savings@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.savings%401.0.1/manifest.json",
                            "permissions":  [
                                                "transactions",
-                                               "profile"
+                                               "profile",
+                                               "navigation"
                                            ]
                        },
                        {
                            "id":  "com.example.sou_sou",
                            "name":  "Sou-sou",
-                           "version":  "1.0.0",
-                           "description":  "The sou-sou tracker as an extension: rotating savings clubs where each member contributes the same amount every round and one member takes the whole pot in turn. Tracked on this phone.",
+                           "version":  "1.0.1",
+                           "description":  "The sou-sou tracker as an extension: rotating savings clubs where each member contributes the same amount every round and one member takes the whole pot in turn.",
                            "publisher":  "BuckMe Examples",
                            "category":  "finance",
                            "official":  true,
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.sou_sou@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.sou_sou%401.0.0/manifest.json",
+                           "tag":  "com.example.sou_sou@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.sou_sou%401.0.1/manifest.json",
                            "permissions":  [
-                                               "transactions"
+                                               "transactions",
+                                               "chat"
                                            ]
                        },
                        {
                            "id":  "com.example.spending",
                            "name":  "Spending",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "Spending as an extension: this month by category, the breakdown chart and quick entry for a new expense.",
                            "publisher":  "BuckMe Examples",
                            "category":  "finance",
@@ -475,8 +481,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.spending@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.spending%401.0.0/manifest.json",
+                           "tag":  "com.example.spending@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.spending%401.0.1/manifest.json",
                            "permissions":  [
                                                "transactions",
                                                "navigation"
