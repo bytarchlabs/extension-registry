@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-25T15:27:41Z",
+    "updated":  "2026-12-25T15:32:21Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -9,6 +9,26 @@
                        "fun"
                    ],
     "extensions":  [
+                       {
+                           "id":  "com.eclipsia.providers",
+                           "name":  "Eclipsia",
+                           "version":  "1.0.0",
+                           "description":  "Video sources for the media center: 53 Eclipsia sources on a shared TMDB catalog, loaded progressively.",
+                           "publisher":  "Eclipsia",
+                           "category":  "fun",
+                           "official":  true,
+                           "rating":  4,
+                           "installs":  0,
+                           "repo":  "bytarchlabs/buckme-extensions",
+                           "tag":  "com.eclipsia.providers@1.0.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.eclipsia.providers%401.0.0/manifest.json",
+                           "permissions":  [
+                                               "network",
+                                               "media",
+                                               "files",
+                                               "navigation"
+                                           ]
+                       },
                        {
                            "id":  "com.example.add_spending",
                            "name":  "Add spending",
@@ -542,16 +562,16 @@
                        {
                            "id":  "com.example.video_providers",
                            "name":  "Video Providers",
-                           "version":  "1.4.0",
-                           "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch, YouTube and Eclipsia (53 sources loaded progressively).",
+                           "version":  "1.5.0",
+                           "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch and YouTube.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
                            "official":  true,
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.video_providers@1.4.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.4.0/manifest.json",
+                           "tag":  "com.example.video_providers@1.5.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.5.0/manifest.json",
                            "permissions":  [
                                                "network",
                                                "media",
