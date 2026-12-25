@@ -1,600 +1,600 @@
 {
-    "format":  1,
-    "updated":  "2026-12-25T03:58:20Z",
-    "categories":  [
-                       "weather",
-                       "finance",
-                       "tools",
-                       "social",
-                       "fun"
-                   ],
-    "extensions":  [
-                       {
-                           "id":  "com.example.add_spending",
-                           "name":  "Add spending",
-                           "version":  "1.0.0",
-                           "description":  "Add spending as an extension: a quick expense form with category, amount and note that writes to the real ledger.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.add_spending@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.add_spending%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.aitools",
-                           "name":  "AI Tools",
-                           "version":  "1.0.2",
-                           "description":  "The app\u0027s AI extras screen as an extension: Savings coach, Budget Snap and smart receipt parsing, running on your local AI model.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "tools",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.aitools@1.0.2",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.aitools%401.0.2/manifest.json",
-                           "permissions":  [
-                                               "notifications",
-                                               "ai"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.ask_buck",
-                           "name":  "Ask BuckMe",
-                           "version":  "1.0.1",
-                           "description":  "Ask BuckMe as an extension: a chat with your local model plus the quick actions it offers.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "ai",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.ask_buck@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.ask_buck%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "ai",
-                                               "storage"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.budget",
-                           "name":  "Budget",
-                           "version":  "1.0.0",
-                           "description":  "Budgets and recurring expenses as an extension: monthly category limits with progress, and recurring bills you mark paid or remove.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.budget@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.budget%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.bulk_pool",
-                           "name":  "Bulk pools",
-                           "version":  "1.0.0",
-                           "description":  "Bulk-buy pooling as an extension: friends go in together on a bulk order until the target quantity is reached, then the creator marks it ordered. Pools travel over the peer network and expire after at most 48 hours.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.bulk_pool@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.bulk_pool%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "social"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.carpool",
-                           "name":  "Carpool",
-                           "version":  "1.0.0",
-                           "description":  "Carpool radar as an extension: friends driving somewhere offer their empty seats, friends heading the same way claim one. Rides leave the radar after 8 hours and travel over the peer network.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.carpool@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.carpool%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "social",
-                                               "location"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.checking",
-                           "name":  "Checking",
-                           "version":  "1.0.1",
-                           "description":  "Your checking account as an extension: the balance, setting it, moving money to savings, and shortcuts to transactions, the scanner and Buck Yourself.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.checking@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.checking%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "profile",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.community",
-                           "name":  "Community",
-                           "version":  "1.0.1",
-                           "description":  "The app\u0027s community board as an extension: announcements, discussions and events shared with nearby BuckMe friends over the peer network.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  5,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.community@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.community%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "social"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.commute",
-                           "name":  "Commute cost",
-                           "version":  "1.0.0",
-                           "description":  "The commute cost tracker as an extension: log each trip\u0027s time and cost, then see what the daily grind really costs per trip and per week. Trip costs are written as normal expense transactions.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.commute@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.commute%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.errands",
-                           "name":  "Errands",
-                           "version":  "1.0.2",
-                           "description":  "Errand pings as an extension: ask nearby friends for a small hand (pick up bread, drop a parcel), take a ping yourself and mark it done. Pings expire after 24 hours and travel over the peer network.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.errands@1.0.2",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.errands%401.0.2/manifest.json",
-                           "permissions":  [
-                                               "social",
-                                               "location"
-                                           ],
-                           "contributes":  {
-                                               "items":  [
-                                                             {
-                                                                 "slot":  "nav.item",
-                                                                 "label":  "Errands",
-                                                                 "icon":  "campaign_rounded"
-                                                             },
-                                                             {
-                                                                 "slot":  "bucks.card",
-                                                                 "title":  "Errands",
-                                                                 "subtitle":  "Ask friends for a small hand",
-                                                                 "icon":  "campaign_rounded",
-                                                                 "color":  "#34C759"
-                                                             }
-                                                         ]
-                                           }
-                       },
-                       {
-                           "id":  "com.example.feed",
-                           "name":  "Feed",
-                           "version":  "1.0.2",
-                           "description":  "The public feed as an extension: moments from friends, story groups with real thumbnails, cheer counts and the story and post viewers.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.feed@1.0.2",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.feed%401.0.2/manifest.json",
-                           "permissions":  [
-                                               "feed",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.friends",
-                           "name":  "Friends",
-                           "version":  "1.0.0",
-                           "description":  "Friends as an extension: the friend list with presence, add by friend code, remove and nudge, over the peer network.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.friends@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.friends%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "chat",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.goals_plus",
-                           "name":  "Goals \u0026 Challenges",
-                           "version":  "1.0.0",
-                           "description":  "Goal home as an extension: saving streak, round-up savings, challenges, wishlist and family pledges, wired to the real app data.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.goals_plus@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.goals_plus%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.help",
-                           "name":  "Help requests",
-                           "version":  "1.0.0",
-                           "description":  "Ask the circle for a ride, a borrowed item, a hand or a recommendation, and answer their requests, over the peer network.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "community",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.help@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.help%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "help"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.insights",
-                           "name":  "Insights",
-                           "version":  "1.0.0",
-                           "description":  "Insights as an extension: trends over your ledger, top categories and the saving streak summary.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.insights@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.insights%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "profile"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.messages",
-                           "name":  "Messages",
-                           "version":  "1.0.0",
-                           "description":  "Private message threads as an extension: see your chats with friends and groups, search them and open one. Messages travel over the peer network, encrypted end to end.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.messages@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.messages%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "chat",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.no_spend",
-                           "name":  "No-spend",
-                           "version":  "1.0.0",
-                           "description":  "No-spend streaks as an extension: streaks counted from the ledger, a two-week streak calendar and the spend zones that nudge the user when they walk into a place where they overspend.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.no_spend@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.no_spend%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "location"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.price_compare",
-                           "name":  "Price compare",
-                           "version":  "1.0.0",
-                           "description":  "The crowdsourced price book as an extension: what you and your friends paid for everyday items, grouped by item with the latest price per store, cheapest first. Prices travel over the peer network.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.price_compare@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.price_compare%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "social"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.profile",
-                           "name":  "Profile",
-                           "version":  "1.0.2",
-                           "description":  "Your profile as an extension: name, handle and bio, your bucks row and the settings shortcuts, wired to the real profile data.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "social",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.profile@1.0.2",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.profile%401.0.2/manifest.json",
-                           "permissions":  [
-                                               "profile",
-                                               "feed",
-                                               "chat",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.receipt_box",
-                           "name":  "Receipt Box",
-                           "version":  "1.0.2",
-                           "description":  "Scanned receipts as an extension: search the archive, open a receipt, split it with friends or delete it.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.receipt_box@1.0.2",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_box%401.0.2/manifest.json",
-                           "permissions":  [
-                                               "receipts",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.receipt_split",
-                           "name":  "Split receipts",
-                           "version":  "1.0.0",
-                           "description":  "Split bills with friends as an extension: create a split, see who paid, mark shares settled and track what is still owed.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.receipt_split@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_split%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "receipts"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.reminders",
-                           "name":  "Bus Reminders",
-                           "version":  "1.0.0",
-                           "description":  "The scheduled bus reminders as an extension: inspect every upcoming departure reminder and cancel one or all.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "utility",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.reminders@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.reminders%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "reminders"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.safety",
-                           "name":  "Safety check-in",
-                           "version":  "1.0.1",
-                           "description":  "Arm a timer before heading out, confirm you are safe, and let the friends you pick get a heads-up if it runs out.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "community",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.safety@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.safety%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "safety",
-                                               "receipts"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.savings",
-                           "name":  "Family Savings",
-                           "version":  "1.0.1",
-                           "description":  "Family Savings as an extension: the locked balance against your goal, setting the goal or balance, and moving money in from checking.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.savings@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.savings%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "profile",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.sou_sou",
-                           "name":  "Sou-sou",
-                           "version":  "1.0.1",
-                           "description":  "The sou-sou tracker as an extension: rotating savings clubs where each member contributes the same amount every round and one member takes the whole pot in turn.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.sou_sou@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.sou_sou%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "chat"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.spending",
-                           "name":  "Spending",
-                           "version":  "1.0.1",
-                           "description":  "Spending as an extension: this month by category, the breakdown chart and quick entry for a new expense.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.spending@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.spending%401.0.1/manifest.json",
-                           "permissions":  [
-                                               "transactions",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.streams",
-                           "name":  "Streams",
-                           "version":  "2.0.1",
-                           "description":  "A media center as an extension: browse provider catalogs, open a title, watch it with a custom player overlay (progress, play/pause, seek, subtitles), and keep a watchlist and continue-watching list.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "fun",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.streams@2.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.streams%402.0.1/manifest.json",
-                           "permissions":  [
-                                               "network",
-                                               "media",
-                                               "files",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.tips",
-                           "name":  "Tips",
-                           "version":  "1.0.0",
-                           "description":  "Money tips as an extension: the AI-written savings tips inbox with read state, a daily auto-tip toggle and on-demand generation from your local model.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "ai",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.tips@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.tips%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "tips"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.transactions",
-                           "name":  "Transactions",
-                           "version":  "1.0.0",
-                           "description":  "Your full transaction ledger as an extension: every spend and income row with category and date, plus quick entry for a new transaction.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "finance",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.transactions@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.transactions%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "transactions"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.updates",
-                           "name":  "Software updates",
-                           "version":  "1.0.0",
-                           "description":  "The in-app updater as an extension: installed version, the latest public release with notes, and download \u0026 install.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "utility",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.updates@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "updates"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.video_providers",
-                           "name":  "Video Providers",
-                           "version":  "1.0.0",
-                           "description":  "Watch videos from Dailymotion, Internet Archive, Invidious, Twitch and YouTube in one media center extension, with Home, Search, Library, title pages and the full-screen player.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "fun",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.video_providers@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "network",
-                                               "media",
-                                               "files",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.weather",
-                           "name":  "Weather",
-                           "version":  "1.1.1",
-                           "description":  "Stock-app style forecast for Belize City from Open-Meteo: gradient sky header, hourly strip, 7-day forecast bars, and a details grid.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "weather",
-                           "official":  true,
-                           "rating":  5,
-                           "installs":  1,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.weather@1.1.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
-                           "permissions":  [
-                                               "network"
-                                           ]
-                       }
-                   ]
+  "format": 1,
+  "updated": "2026-12-25T04:51:24Z",
+  "categories": [
+    "weather",
+    "finance",
+    "tools",
+    "social",
+    "fun"
+  ],
+  "extensions": [
+    {
+      "id": "com.example.add_spending",
+      "name": "Add spending",
+      "version": "1.0.0",
+      "description": "Add spending as an extension: a quick expense form with category, amount and note that writes to the real ledger.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.add_spending@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.add_spending%401.0.0/manifest.json",
+      "permissions": [
+        "transactions",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.aitools",
+      "name": "AI Tools",
+      "version": "1.0.2",
+      "description": "The app's AI extras screen as an extension: Savings coach, Budget Snap and smart receipt parsing, running on your local AI model.",
+      "publisher": "BytArch Officials",
+      "category": "tools",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.aitools@1.0.2",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.aitools%401.0.2/manifest.json",
+      "permissions": [
+        "notifications",
+        "ai"
+      ]
+    },
+    {
+      "id": "com.example.ask_buck",
+      "name": "Ask BuckMe",
+      "version": "1.0.1",
+      "description": "Ask BuckMe as an extension: a chat with your local model plus the quick actions it offers.",
+      "publisher": "BytArch Officials",
+      "category": "ai",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.ask_buck@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.ask_buck%401.0.1/manifest.json",
+      "permissions": [
+        "ai",
+        "storage"
+      ]
+    },
+    {
+      "id": "com.example.budget",
+      "name": "Budget",
+      "version": "1.0.0",
+      "description": "Budgets and recurring expenses as an extension: monthly category limits with progress, and recurring bills you mark paid or remove.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.budget@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.budget%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.bulk_pool",
+      "name": "Bulk pools",
+      "version": "1.0.0",
+      "description": "Bulk-buy pooling as an extension: friends go in together on a bulk order until the target quantity is reached, then the creator marks it ordered. Pools travel over the peer network and expire after at most 48 hours.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.bulk_pool@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.bulk_pool%401.0.0/manifest.json",
+      "permissions": [
+        "social"
+      ]
+    },
+    {
+      "id": "com.example.carpool",
+      "name": "Carpool",
+      "version": "1.0.0",
+      "description": "Carpool radar as an extension: friends driving somewhere offer their empty seats, friends heading the same way claim one. Rides leave the radar after 8 hours and travel over the peer network.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.carpool@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.carpool%401.0.0/manifest.json",
+      "permissions": [
+        "social",
+        "location"
+      ]
+    },
+    {
+      "id": "com.example.checking",
+      "name": "Checking",
+      "version": "1.0.1",
+      "description": "Your checking account as an extension: the balance, setting it, moving money to savings, and shortcuts to transactions, the scanner and Buck Yourself.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.checking@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.checking%401.0.1/manifest.json",
+      "permissions": [
+        "transactions",
+        "profile",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.community",
+      "name": "Community",
+      "version": "1.0.1",
+      "description": "The app's community board as an extension: announcements, discussions and events shared with nearby BuckMe friends over the peer network.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 5,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.community@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.community%401.0.1/manifest.json",
+      "permissions": [
+        "social"
+      ]
+    },
+    {
+      "id": "com.example.commute",
+      "name": "Commute cost",
+      "version": "1.0.0",
+      "description": "The commute cost tracker as an extension: log each trip's time and cost, then see what the daily grind really costs per trip and per week. Trip costs are written as normal expense transactions.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.commute@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.commute%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.errands",
+      "name": "Errands",
+      "version": "1.0.2",
+      "description": "Errand pings as an extension: ask nearby friends for a small hand (pick up bread, drop a parcel), take a ping yourself and mark it done. Pings expire after 24 hours and travel over the peer network.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.errands@1.0.2",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.errands%401.0.2/manifest.json",
+      "permissions": [
+        "social",
+        "location"
+      ],
+      "contributes": {
+        "items": [
+          {
+            "slot": "nav.item",
+            "label": "Errands",
+            "icon": "campaign_rounded"
+          },
+          {
+            "slot": "bucks.card",
+            "title": "Errands",
+            "subtitle": "Ask friends for a small hand",
+            "icon": "campaign_rounded",
+            "color": "#34C759"
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.example.feed",
+      "name": "Feed",
+      "version": "1.0.2",
+      "description": "The public feed as an extension: moments from friends, story groups with real thumbnails, cheer counts and the story and post viewers.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.feed@1.0.2",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.feed%401.0.2/manifest.json",
+      "permissions": [
+        "feed",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.friends",
+      "name": "Friends",
+      "version": "1.0.0",
+      "description": "Friends as an extension: the friend list with presence, add by friend code, remove and nudge, over the peer network.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.friends@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.friends%401.0.0/manifest.json",
+      "permissions": [
+        "chat",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.goals_plus",
+      "name": "Goals & Challenges",
+      "version": "1.0.0",
+      "description": "Goal home as an extension: saving streak, round-up savings, challenges, wishlist and family pledges, wired to the real app data.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.goals_plus@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.goals_plus%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.help",
+      "name": "Help requests",
+      "version": "1.0.0",
+      "description": "Ask the circle for a ride, a borrowed item, a hand or a recommendation, and answer their requests, over the peer network.",
+      "publisher": "BytArch Officials",
+      "category": "community",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.help@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.help%401.0.0/manifest.json",
+      "permissions": [
+        "help"
+      ]
+    },
+    {
+      "id": "com.example.insights",
+      "name": "Insights",
+      "version": "1.0.0",
+      "description": "Insights as an extension: trends over your ledger, top categories and the saving streak summary.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.insights@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.insights%401.0.0/manifest.json",
+      "permissions": [
+        "transactions",
+        "profile"
+      ]
+    },
+    {
+      "id": "com.example.messages",
+      "name": "Messages",
+      "version": "1.0.0",
+      "description": "Private message threads as an extension: see your chats with friends and groups, search them and open one. Messages travel over the peer network, encrypted end to end.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.messages@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.messages%401.0.0/manifest.json",
+      "permissions": [
+        "chat",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.no_spend",
+      "name": "No-spend",
+      "version": "1.0.0",
+      "description": "No-spend streaks as an extension: streaks counted from the ledger, a two-week streak calendar and the spend zones that nudge the user when they walk into a place where they overspend.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.no_spend@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.no_spend%401.0.0/manifest.json",
+      "permissions": [
+        "transactions",
+        "location"
+      ]
+    },
+    {
+      "id": "com.example.price_compare",
+      "name": "Price compare",
+      "version": "1.0.0",
+      "description": "The crowdsourced price book as an extension: what you and your friends paid for everyday items, grouped by item with the latest price per store, cheapest first. Prices travel over the peer network.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.price_compare@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.price_compare%401.0.0/manifest.json",
+      "permissions": [
+        "social"
+      ]
+    },
+    {
+      "id": "com.example.profile",
+      "name": "Profile",
+      "version": "1.0.2",
+      "description": "Your profile as an extension: name, handle and bio, your bucks row and the settings shortcuts, wired to the real profile data.",
+      "publisher": "BytArch Officials",
+      "category": "social",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.profile@1.0.2",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.profile%401.0.2/manifest.json",
+      "permissions": [
+        "profile",
+        "feed",
+        "chat",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.receipt_box",
+      "name": "Receipt Box",
+      "version": "1.0.2",
+      "description": "Scanned receipts as an extension: search the archive, open a receipt, split it with friends or delete it.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.receipt_box@1.0.2",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_box%401.0.2/manifest.json",
+      "permissions": [
+        "receipts",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.receipt_split",
+      "name": "Split receipts",
+      "version": "1.0.0",
+      "description": "Split bills with friends as an extension: create a split, see who paid, mark shares settled and track what is still owed.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.receipt_split@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.receipt_split%401.0.0/manifest.json",
+      "permissions": [
+        "receipts"
+      ]
+    },
+    {
+      "id": "com.example.reminders",
+      "name": "Bus Reminders",
+      "version": "1.0.0",
+      "description": "The scheduled bus reminders as an extension: inspect every upcoming departure reminder and cancel one or all.",
+      "publisher": "BytArch Officials",
+      "category": "utility",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.reminders@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.reminders%401.0.0/manifest.json",
+      "permissions": [
+        "reminders"
+      ]
+    },
+    {
+      "id": "com.example.safety",
+      "name": "Safety check-in",
+      "version": "1.0.1",
+      "description": "Arm a timer before heading out, confirm you are safe, and let the friends you pick get a heads-up if it runs out.",
+      "publisher": "BytArch Officials",
+      "category": "community",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.safety@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.safety%401.0.1/manifest.json",
+      "permissions": [
+        "safety",
+        "receipts"
+      ]
+    },
+    {
+      "id": "com.example.savings",
+      "name": "Family Savings",
+      "version": "1.0.1",
+      "description": "Family Savings as an extension: the locked balance against your goal, setting the goal or balance, and moving money in from checking.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.savings@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.savings%401.0.1/manifest.json",
+      "permissions": [
+        "transactions",
+        "profile",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.sou_sou",
+      "name": "Sou-sou",
+      "version": "1.0.1",
+      "description": "The sou-sou tracker as an extension: rotating savings clubs where each member contributes the same amount every round and one member takes the whole pot in turn.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.sou_sou@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.sou_sou%401.0.1/manifest.json",
+      "permissions": [
+        "transactions",
+        "chat"
+      ]
+    },
+    {
+      "id": "com.example.spending",
+      "name": "Spending",
+      "version": "1.0.1",
+      "description": "Spending as an extension: this month by category, the breakdown chart and quick entry for a new expense.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.spending@1.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.spending%401.0.1/manifest.json",
+      "permissions": [
+        "transactions",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.streams",
+      "name": "Streams",
+      "version": "2.0.1",
+      "description": "A media center as an extension: browse provider catalogs, open a title, watch it with a custom player overlay (progress, play/pause, seek, subtitles), and keep a watchlist and continue-watching list.",
+      "publisher": "BytArch Officials",
+      "category": "fun",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.streams@2.0.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.streams%402.0.1/manifest.json",
+      "permissions": [
+        "network",
+        "media",
+        "files",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.tips",
+      "name": "Tips",
+      "version": "1.0.0",
+      "description": "Money tips as an extension: the AI-written savings tips inbox with read state, a daily auto-tip toggle and on-demand generation from your local model.",
+      "publisher": "BytArch Officials",
+      "category": "ai",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.tips@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.tips%401.0.0/manifest.json",
+      "permissions": [
+        "tips"
+      ]
+    },
+    {
+      "id": "com.example.transactions",
+      "name": "Transactions",
+      "version": "1.0.0",
+      "description": "Your full transaction ledger as an extension: every spend and income row with category and date, plus quick entry for a new transaction.",
+      "publisher": "BytArch Officials",
+      "category": "finance",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.transactions@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.transactions%401.0.0/manifest.json",
+      "permissions": [
+        "transactions"
+      ]
+    },
+    {
+      "id": "com.example.updates",
+      "name": "Software updates",
+      "version": "1.0.0",
+      "description": "The in-app updater as an extension: installed version, the latest public release with notes, and download & install.",
+      "publisher": "BytArch Officials",
+      "category": "utility",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.updates@1.0.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.0/manifest.json",
+      "permissions": [
+        "updates"
+      ]
+    },
+    {
+      "id": "com.example.video_providers",
+      "name": "Video Providers",
+      "version": "1.1.0",
+      "description": "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch and YouTube.",
+      "publisher": "BytArch Officials",
+      "category": "fun",
+      "official": true,
+      "rating": 4,
+      "installs": 0,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.video_providers@1.1.0",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.1.0/manifest.json",
+      "permissions": [
+        "network",
+        "media",
+        "files",
+        "navigation"
+      ]
+    },
+    {
+      "id": "com.example.weather",
+      "name": "Weather",
+      "version": "1.1.1",
+      "description": "Stock-app style forecast for Belize City from Open-Meteo: gradient sky header, hourly strip, 7-day forecast bars, and a details grid.",
+      "publisher": "BytArch Officials",
+      "category": "weather",
+      "official": true,
+      "rating": 5,
+      "installs": 1,
+      "repo": "bytarchlabs/buckme-extensions",
+      "tag": "com.example.weather@1.1.1",
+      "manifestUrl": "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
+      "permissions": [
+        "network"
+      ]
+    }
+  ]
 }
