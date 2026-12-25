@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-25T05:20:07Z",
+    "updated":  "2026-12-25T05:44:14Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -542,7 +542,7 @@
                        {
                            "id":  "com.example.video_providers",
                            "name":  "Video Providers",
-                           "version":  "1.1.0",
+                           "version":  "1.2.0",
                            "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch and YouTube.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -550,8 +550,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.video_providers@1.1.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.1.0/manifest.json",
+                           "tag":  "com.example.video_providers@1.2.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.2.0/manifest.json",
                            "permissions":  [
                                                "network",
                                                "media",
