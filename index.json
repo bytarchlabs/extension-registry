@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-25T03:56:56Z",
+    "updated":  "2026-12-25T03:58:20Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -131,26 +131,6 @@
                            "permissions":  [
                                                "transactions",
                                                "profile",
-                                               "navigation"
-                                           ]
-                       },
-                       {
-                           "id":  "com.example.cloudstream_providers",
-                           "name":  "CloudStream Providers",
-                           "version":  "1.0.0",
-                           "description":  "The official CloudStream provider sources as an extension: Dailymotion, Internet Archive, Invidious, Twitch and YouTube, with Home, Search, Library, title pages and the full-screen player.",
-                           "publisher":  "BytArch Officials",
-                           "category":  "fun",
-                           "official":  true,
-                           "rating":  4,
-                           "installs":  0,
-                           "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.cloudstream_providers@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.cloudstream_providers%401.0.0/manifest.json",
-                           "permissions":  [
-                                               "network",
-                                               "media",
-                                               "files",
                                                "navigation"
                                            ]
                        },
@@ -577,6 +557,26 @@
                            "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.0/manifest.json",
                            "permissions":  [
                                                "updates"
+                                           ]
+                       },
+                       {
+                           "id":  "com.example.video_providers",
+                           "name":  "Video Providers",
+                           "version":  "1.0.0",
+                           "description":  "Watch videos from Dailymotion, Internet Archive, Invidious, Twitch and YouTube in one media center extension, with Home, Search, Library, title pages and the full-screen player.",
+                           "publisher":  "BytArch Officials",
+                           "category":  "fun",
+                           "official":  true,
+                           "rating":  4,
+                           "installs":  0,
+                           "repo":  "bytarchlabs/buckme-extensions",
+                           "tag":  "com.example.video_providers@1.0.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.0.0/manifest.json",
+                           "permissions":  [
+                                               "network",
+                                               "media",
+                                               "files",
+                                               "navigation"
                                            ]
                        },
                        {
