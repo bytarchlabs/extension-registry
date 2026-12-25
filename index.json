@@ -563,7 +563,7 @@
                            "id":  "com.example.video_providers",
                            "name":  "Video Providers",
                            "version":  "1.1.0",
-                           "description":  "Watch videos from Dailymotion, Internet Archive, Invidious, Twitch and YouTube in one media center extension, with Home, Search, Library, title pages and the full-screen player.",
+                           "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch and YouTube.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
                            "official":  true,
