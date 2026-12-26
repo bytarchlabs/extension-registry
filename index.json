@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-26T11:56:12Z",
+    "updated":  "2026-12-26T11:57:57Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -542,7 +542,7 @@
                        {
                            "id":  "com.example.video_providers",
                            "name":  "Video Providers",
-                           "version":  "1.28.0",
+                           "version":  "1.28.1",
                            "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch, YouTube, LiveSports and BytArch (every Eclipsia source plus Kitsu/AniList anime, TMDB and NetMirror in one provider).",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -550,8 +550,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.video_providers@1.28.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.28.0/manifest.json",
+                           "tag":  "com.example.video_providers@1.28.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.28.1/manifest.json",
                            "permissions":  [
                                                "network",
                                                "media",
