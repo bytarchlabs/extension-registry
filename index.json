@@ -542,7 +542,7 @@
                        {
                            "id":  "com.example.video_providers",
                            "name":  "Video Providers",
-                           "version":  "1.17.0",
+                           "version":  "1.18.0",
                            "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch, YouTube, the Eclipsia family (53 sources), Netflix/Prime Video/Disney+ Hotstar through NetMirror and LiveSports.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -550,8 +550,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.video_providers@1.17.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.17.0/manifest.json",
+                           "tag":  "com.example.video_providers@1.18.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.18.0/manifest.json",
                            "permissions":  [
                                                "network",
                                                "media",
