@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-28T08:14:23.961Z",
+    "updated":  "2026-12-28T15:46:21.199Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -559,7 +559,7 @@
                        {
                            "id":  "com.example.video_providers",
                            "name":  "NewGen",
-                           "version":  "1.30.16",
+                           "version":  "1.30.17",
                            "description":  "NewGen is a Netflix-style extension for BuckMe, developed by BytArch, allowing subscribed users to stream and download Anime, Movies, Live TV, Series and Short Dramas. A valid subscription is required.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -567,8 +567,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.video_providers@1.30.16",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.30.16/manifest.json",
+                           "tag":  "com.example.video_providers@1.30.17",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.30.17/manifest.json",
                            "permissions":  [
                                                "network",
                                                "media",
