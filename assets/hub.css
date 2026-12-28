@@ -697,13 +697,6 @@ button { cursor: pointer; }
 
 .install-block .section-note { margin-top: 9px; }
 
-.link-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
-}
-
 .related { margin-top: 28px; }
 
 .side-item {

@@ -68,11 +68,6 @@
       '&id=' + encodeURIComponent(e.id);
   }
 
-  function releaseUrl(e) {
-    return 'https://github.com/' + e.repo + '/releases/tag/' +
-      encodeURIComponent(e.tag);
-  }
-
   function byRank(a, b) {
     var oa = a.official ? 1 : 0, ob = b.official ? 1 : 0;
     if (oa !== ob) return ob - oa;
@@ -266,7 +261,6 @@
         '</div>' +
         '<div class="detail-actions">' +
           '<a class="btn primary" href="' + esc(link) + '">Open in BuckMe</a>' +
-          '<a class="btn" href="' + esc(releaseUrl(e)) + '" target="_blank" rel="noopener">Release</a>' +
         '</div>' +
       '</div>' +
       '<div class="detail-grid">' +
@@ -295,10 +289,6 @@
               '<button class="btn small" type="button" data-copy="' + esc(link) + '">Copy</button>' +
             '</div>' +
             '<p class="section-note">Open this link on your phone to install it in BuckMe.</p>' +
-            '<div class="link-actions">' +
-              '<a class="btn small" href="' + esc(e.manifestUrl) + '" target="_blank" rel="noopener">Manifest</a>' +
-              '<a class="btn small" href="https://github.com/' + esc(e.repo) + '" target="_blank" rel="noopener">Source</a>' +
-            '</div>' +
           '</div>' +
           (related.length
             ? '<div class="related">' +
