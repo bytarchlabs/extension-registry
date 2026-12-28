@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-28T17:43:48.648Z",
+    "updated":  "2026-12-28T19:54:35.135Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -530,6 +530,7 @@
                            "publisher":  "BytArch Officials",
                            "category":  "utility",
                            "official":  true,
+                           "installByDefault":  true,
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
