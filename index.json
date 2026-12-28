@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-28T06:51:08.180Z",
+    "updated":  "2026-12-28T07:00:10.427Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -554,6 +554,27 @@
                            "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.weather%401.1.1/manifest.json",
                            "permissions":  [
                                                "network"
+                                           ]
+                       },
+                       {
+                           "id":  "com.example.video_providers",
+                           "name":  "Video Providers",
+                           "version":  "1.30.14",
+                           "description":  "Video sources for the media center: Dailymotion, Internet Archive, Invidious, Twitch, YouTube, LiveSports and BytArch (every Eclipsia source plus Kitsu/AniList anime, TMDB and NetMirror in one provider).",
+                           "publisher":  "BytArch Officials",
+                           "category":  "fun",
+                           "official":  true,
+                           "rating":  4,
+                           "installs":  0,
+                           "repo":  "bytarchlabs/buckme-extensions",
+                           "tag":  "com.example.video_providers@1.30.14",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.video_providers%401.30.14/manifest.json",
+                           "permissions":  [
+                                               "network",
+                                               "media",
+                                               "files",
+                                               "navigation",
+                                               "storage"
                                            ]
                        }
                    ]
