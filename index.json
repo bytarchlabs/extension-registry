@@ -525,7 +525,7 @@
                        {
                            "id":  "com.example.updates",
                            "name":  "Software updates",
-                           "version":  "1.0.0",
+                           "version":  "1.0.1",
                            "description":  "The in-app updater as an extension: installed version, the latest public release with notes, and download \u0026 install.",
                            "publisher":  "BytArch Officials",
                            "category":  "utility",
@@ -534,8 +534,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.updates@1.0.0",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.0/manifest.json",
+                           "tag":  "com.example.updates@1.0.1",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.1/manifest.json",
                            "permissions":  [
                                                "updates"
                                            ]
