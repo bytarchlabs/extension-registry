@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-29T05:00:00.000Z",
+    "updated":  "2026-12-30T03:10:44.367Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -576,6 +576,24 @@
                                                "files",
                                                "navigation",
                                                "storage"
+                                           ]
+                       },
+                       {
+                           "id":  "com.bytarch.games",
+                           "name":  "Games",
+                           "version":  "1.0.0",
+                           "description":  "Pick-up-and-play web games running inside the app embedded browser: 2048 and Flappy Bird.",
+                           "publisher":  "BytArch Officials",
+                           "category":  "fun",
+                           "official":  true,
+                           "installByDefault":  false,
+                           "rating":  4,
+                           "installs":  0,
+                           "repo":  "bytarchlabs/buckme-extensions",
+                           "tag":  "com.bytarch.games@1.0.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.0.0/manifest.json",
+                           "permissions":  [
+                                               "network"
                                            ]
                        }
                    ]
