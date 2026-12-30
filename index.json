@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-30T03:22:08.858Z",
+    "updated":  "2026-12-30T03:23:58.560Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -581,7 +581,7 @@
                        {
                            "id":  "com.bytarch.games",
                            "name":  "Games",
-                           "version":  "1.0.4",
+                           "version":  "1.0.5",
                            "description":  "Super Mario Bros. (NES) running in an emulator inside the app embedded browser.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -590,8 +590,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.bytarch.games@1.0.4",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.0.4/manifest.json",
+                           "tag":  "com.bytarch.games@1.0.5",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.0.5/manifest.json",
                            "permissions":  [
                                                "network"
                                            ]
