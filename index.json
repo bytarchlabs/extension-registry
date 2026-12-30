@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-30T04:26:20.428Z",
+    "updated":  "2026-12-30T04:31:51.071Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -581,7 +581,7 @@
                        {
                            "id":  "com.bytarch.games",
                            "name":  "Games",
-                           "version":  "1.3.1",
+                           "version":  "1.3.2",
                            "description":  "Super Mario Bros. (NES) and Pokemon Red (Game Boy) running in emulators inside the app embedded browser, with save states.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -590,8 +590,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.bytarch.games@1.3.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.3.1/manifest.json",
+                           "tag":  "com.bytarch.games@1.3.2",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.3.2/manifest.json",
                            "permissions":  [
                                                "network",
                                                "storage",
