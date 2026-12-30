@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-30T06:18:55.334Z",
+    "updated":  "2026-12-30T06:26:05.056Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -581,7 +581,7 @@
                        {
                            "id":  "com.bytarch.games",
                            "name":  "Games",
-                           "version":  "1.6.1",
+                           "version":  "1.6.2",
                            "description":  "NES, Game Boy and DOS games (js-dos) running inside the app embedded browser, with save slots and screenshots.",
                            "publisher":  "BytArch Officials",
                            "category":  "fun",
@@ -590,8 +590,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.bytarch.games@1.6.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.6.1/manifest.json",
+                           "tag":  "com.bytarch.games@1.6.2",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.games%401.6.2/manifest.json",
                            "permissions":  [
                                                "network",
                                                "storage",
