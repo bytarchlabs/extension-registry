@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-30T04:50:01.214Z",
+    "updated":  "2026-12-30T05:01:29.226Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -596,6 +596,26 @@
                                                "network",
                                                "storage",
                                                "files",
+                                               "navigation"
+                                           ]
+                       },
+                       {
+                           "id":  "com.bytarch.wanix",
+                           "name":  "Wanix",
+                           "version":  "1.0.0",
+                           "description":  "Wanix - an embeddable Unix-like environment in the browser. A terminal with a writable namespace, Wasm tasks and Linux VMs, all client-side.",
+                           "publisher":  "BytArch Officials",
+                           "category":  "tools",
+                           "official":  true,
+                           "installByDefault":  false,
+                           "rating":  4,
+                           "installs":  0,
+                           "repo":  "bytarchlabs/buckme-extensions",
+                           "tag":  "com.bytarch.wanix@1.0.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.wanix%401.0.0/manifest.json",
+                           "permissions":  [
+                                               "network",
+                                               "storage",
                                                "navigation"
                                            ]
                        }
