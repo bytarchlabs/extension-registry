@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "updated":  "2026-12-30T06:26:05.056Z",
+    "updated":  "2026-12-31T00:06:58.187Z",
     "categories":  [
                        "weather",
                        "finance",
@@ -617,6 +617,25 @@
                                                "network",
                                                "storage",
                                                "navigation"
+                                           ]
+                       },
+                       {
+                           "id":  "com.bytarch.pi_chat",
+                           "name":  "Pi Chat",
+                           "version":  "1.0.0",
+                           "description":  "Chat with the free Pi AI (pi.ai) inside BuckMe.",
+                           "publisher":  "BytArch Officials",
+                           "category":  "tools",
+                           "official":  true,
+                           "installByDefault":  false,
+                           "rating":  4,
+                           "installs":  0,
+                           "repo":  "bytarchlabs/buckme-extensions",
+                           "tag":  "com.bytarch.pi_chat@1.0.0",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.pi_chat%401.0.0/manifest.json",
+                           "permissions":  [
+                                               "network",
+                                               "storage"
                                            ]
                        }
                    ]
