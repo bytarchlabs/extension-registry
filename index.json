@@ -1,4 +1,4 @@
-{
+﻿{
     "format":  1,
     "updated":  "2026-12-31T00:20:35.665Z",
     "categories":  [
@@ -620,7 +620,7 @@
                        {
                            "id":  "com.bytarch.ai_chat",
                            "name":  "AI Chat",
-                           "version":  "1.0.59",
+                           "version":  "1.0.60",
                            "description":  "A simple AI chat assistant built into BuckMe.",
                            "publisher":  "BytArch Officials",
                            "category":  "tools",
@@ -629,8 +629,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.bytarch.ai_chat@1.0.59",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.ai_chat%401.0.59/manifest.json",
+                           "tag":  "com.bytarch.ai_chat@1.0.60",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.bytarch.ai_chat%401.0.60/manifest.json",
                            "permissions":  [
                                                "network",
                                                "storage",
