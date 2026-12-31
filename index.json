@@ -523,6 +523,8 @@
                                            ]
                        },
                        {
+                           "id":  "com.example.updates",
+                           "name":  "Software updates",
                            "version":  "1.0.2",
                            "description":  "The in-app updater as an extension: installed version, the latest public release with notes, and download \u0026 install.",
                            "publisher":  "BytArch Officials",
