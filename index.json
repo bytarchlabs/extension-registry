@@ -48,7 +48,7 @@
                        {
                            "id":  "com.example.ask_buck",
                            "name":  "Ask BuckMe",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Ask BuckMe as an extension: a chat with your local model plus the quick actions it offers.",
                            "publisher":  "BytArch Officials",
                            "category":  "ai",
@@ -118,7 +118,7 @@
                        {
                            "id":  "com.example.checking",
                            "name":  "Checking",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Your checking account as an extension: the balance, setting it, moving money to savings, and shortcuts to transactions, the scanner and Buck Yourself.",
                            "publisher":  "BytArch Officials",
                            "category":  "finance",
@@ -137,7 +137,7 @@
                        {
                            "id":  "com.example.community",
                            "name":  "Community",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "The app\u0027s community board as an extension: announcements, discussions and events shared with nearby BuckMe friends over the peer network.",
                            "publisher":  "BytArch Officials",
                            "category":  "social",
@@ -418,7 +418,7 @@
                        {
                            "id":  "com.example.safety",
                            "name":  "Safety check-in",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Arm a timer before heading out, confirm you are safe, and let the friends you pick get a heads-up if it runs out.",
                            "publisher":  "BytArch Officials",
                            "category":  "community",
@@ -436,7 +436,7 @@
                        {
                            "id":  "com.example.savings",
                            "name":  "Family Savings",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Family Savings as an extension: the locked balance against your goal, setting the goal or balance, and moving money in from checking.",
                            "publisher":  "BytArch Officials",
                            "category":  "finance",
@@ -455,7 +455,7 @@
                        {
                            "id":  "com.example.sou_sou",
                            "name":  "Sou-sou",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "The sou-sou tracker as an extension: rotating savings clubs where each member contributes the same amount every round and one member takes the whole pot in turn.",
                            "publisher":  "BytArch Officials",
                            "category":  "finance",
@@ -473,7 +473,7 @@
                        {
                            "id":  "com.example.spending",
                            "name":  "Spending",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "Spending as an extension: this month by category, the breakdown chart and quick entry for a new expense.",
                            "publisher":  "BytArch Officials",
                            "category":  "finance",
@@ -525,7 +525,7 @@
                        {
                            "id":  "com.example.updates",
                            "name":  "Software updates",
-                           "version":  "1.0.1",
+                           "version":  "1.0.2",
                            "description":  "The in-app updater as an extension: installed version, the latest public release with notes, and download \u0026 install.",
                            "publisher":  "BytArch Officials",
                            "category":  "utility",
@@ -534,8 +534,8 @@
                            "rating":  4,
                            "installs":  0,
                            "repo":  "bytarchlabs/buckme-extensions",
-                           "tag":  "com.example.updates@1.0.1",
-                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.1/manifest.json",
+                           "tag":  "com.example.updates@1.0.2",
+                           "manifestUrl":  "https://github.com/bytarchlabs/buckme-extensions/releases/download/com.example.updates%401.0.2/manifest.json",
                            "permissions":  [
                                                "updates"
                                            ]
