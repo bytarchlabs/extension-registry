@@ -63,7 +63,18 @@
       '<span class="star" aria-hidden="true">★</span>' + text + '</span>';
   }
 
+  // A GitHub repo reference ("owner/name") is installable through Releases.
+  function hasUsableRepo(e) {
+    return typeof e.repo === 'string' && /^[\w.-]+\/[\w.-]+$/.test(e.repo.trim());
+  }
+
   function installLink(e) {
+    var manifestUrl = String(e.manifestUrl || '').trim();
+    // Extensions hosted outside GitHub Releases install straight from their
+    // manifest URL (the app fetches the sibling bundle.ast).
+    if (!hasUsableRepo(e) && /^https:\/\//i.test(manifestUrl)) {
+      return 'buckme://extension?url=' + encodeURIComponent(manifestUrl);
+    }
     return 'buckme://extension?repo=' + encodeURIComponent(e.repo) +
       '&id=' + encodeURIComponent(e.id);
   }
